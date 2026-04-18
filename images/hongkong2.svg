@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0"    stop-color="#181a4a"/>
+      <stop offset="0.38" stop-color="#5a3a7d"/>
+      <stop offset="0.72" stop-color="#d27860"/>
+      <stop offset="1"    stop-color="#f4b668"/>
+    </linearGradient>
+    <radialGradient id="sunset" cx="73%" cy="82%" r="28%">
+      <stop offset="0"    stop-color="#fff8cf" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f9b373" stop-opacity="0.55"/>
+      <stop offset="1"    stop-color="#f9b373" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dim2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"    stop-color="#000" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#000" stop-opacity="0.18"/>
+      <stop offset="1"    stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="450" fill="url(#sky2)"/>
+
+  <!-- Sun -->
+  <circle cx="1168" cy="372" r="52" fill="#fffbdc" opacity="0.9"/>
+  <rect width="1600" height="450" fill="url(#sunset)"/>
+
+  <!-- Thin clouds -->
+  <g fill="#f6c8a4" opacity="0.42">
+    <ellipse cx="280"  cy="105" rx="140" ry="9"/>
+    <ellipse cx="700"  cy="70"  rx="160" ry="7"/>
+    <ellipse cx="1100" cy="120" rx="180" ry="9"/>
+    <ellipse cx="1450" cy="170" rx="120" ry="8"/>
+  </g>
+
+  <!-- Distant mountains -->
+  <path d="M 0 295 Q 200 230 450 270 T 900 240 T 1400 280 T 1600 260 L 1600 450 L 0 450 Z"
+        fill="#32245c" opacity="0.62"/>
+
+  <!-- Skyline silhouette -->
+  <path d="M 0 450 L 0 335 L 35 335 L 35 315 L 75 315 L 75 290 L 110 290 L 110 335 L 150 335 L 150 275 L 180 250 L 215 275 L 215 320 L 250 320 L 250 300 L 290 300 L 290 280 L 330 280 L 330 240 L 375 240 L 375 320 L 405 320 L 405 300 L 440 300 L 440 170 L 460 140 L 480 170 L 480 290 L 525 290 L 525 260 L 565 260 L 565 300 L 605 300 L 605 240 L 650 240 L 650 155 L 670 125 L 695 155 L 695 295 L 740 295 L 740 320 L 780 320 L 780 280 L 820 280 L 820 300 L 860 300 L 860 230 L 895 210 L 935 220 L 975 240 L 975 300 L 1010 300 L 1010 280 L 1050 280 L 1050 320 L 1085 320 L 1085 260 L 1125 260 L 1125 300 L 1165 300 L 1165 250 L 1215 250 L 1215 310 L 1255 310 L 1255 180 L 1275 148 L 1300 180 L 1300 290 L 1340 290 L 1340 320 L 1380 320 L 1380 290 L 1420 290 L 1420 270 L 1465 270 L 1465 240 L 1505 240 L 1505 300 L 1545 300 L 1545 285 L 1585 285 L 1585 320 L 1600 320 L 1600 450 Z"
+        fill="#1a0e3a"/>
+
+  <!-- Water body -->
+  <rect x="0" y="395" width="1600" height="55" fill="#25144a" opacity="0.55"/>
+
+  <!-- Sun reflection on water -->
+  <g fill="#fffbdc" opacity="0.32">
+    <rect x="1118" y="400" width="100" height="2.5"/>
+    <rect x="1138" y="410" width="60"  height="2"/>
+    <rect x="1146" y="420" width="40"  height="2"/>
+    <rect x="1150" y="430" width="28"  height="2"/>
+  </g>
+
+  <!-- Warm window lights -->
+  <g fill="#ffd48a" opacity="0.82">
+    <circle cx="75"   cy="305" r="1.6"/>
+    <circle cx="180"  cy="280" r="1.6"/>
+    <circle cx="260"  cy="295" r="1.6"/>
+    <circle cx="470"  cy="200" r="1.6"/>
+    <circle cx="470"  cy="240" r="1.6"/>
+    <circle cx="680"  cy="200" r="1.6"/>
+    <circle cx="680"  cy="260" r="1.6"/>
+    <circle cx="905"  cy="260" r="1.6"/>
+    <circle cx="1100" cy="280" r="1.6"/>
+    <circle cx="1285" cy="220" r="1.6"/>
+    <circle cx="1485" cy="280" r="1.6"/>
+  </g>
+
+  <!-- Left darkening for caption legibility -->
+  <rect width="1600" height="450" fill="url(#dim2)"/>
+</svg>
